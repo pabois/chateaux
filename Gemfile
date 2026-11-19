@@ -1,7 +1,7 @@
 source 'https://rubygems.org'
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby '3.4.8'
+ruby '3.4.13'
 
 gem "aws-sdk-s3", require: false
 gem "benchmark", "~> 0.5.0"
