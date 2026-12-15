@@ -1,7 +1,7 @@
 source 'https://rubygems.org'
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby '3.4.13'
+ruby '4.0.10'
 
 gem "aws-sdk-s3", require: false
 gem "benchmark", "~> 0.5.0"
@@ -10,6 +10,7 @@ gem 'bootstrap-sass'
 gem 'breadcrumbs_on_rails'
 gem 'font-awesome-sass'
 gem 'image_processing'
+gem 'mini_magick'
 gem 'jquery-rails'
 gem "nested_form"
 gem "ostruct", "~> 0.6.3"
